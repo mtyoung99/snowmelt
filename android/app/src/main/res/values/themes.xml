@@ -1,0 +1,9 @@
+<resources>
+    <color name="ic_bg">#e4eff7</color>
+    <color name="snow">#DBE8F2</color>
+    <style name="Theme.Snowmelt" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/snow</item>
+        <item name="android:colorPrimary">@color/ic_bg</item>
+        <item name="android:colorAccent">#C2410F</item>
+    </style>
+</resources>

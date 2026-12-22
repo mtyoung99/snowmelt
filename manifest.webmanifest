@@ -1,0 +1,32 @@
+{
+  "name": "Snowmelt",
+  "short_name": "Snowmelt",
+  "description": "A brick breaker for the phone: bounce a warm spark to break walls of ice and let spring through. Journey, Daily Thaw, Classic, Avalanche, Volley and Calm.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#dbe8f2",
+  "theme_color": "#dbe8f2",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

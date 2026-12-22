@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Snowmelt</string>
+    <string name="daily">Daily</string>
+    <string name="daily_long">Daily Thaw</string>
+    <string name="classic">Classic</string>
+    <string name="journey">Journey</string>
+    <string name="calm">Calm</string>
+</resources>

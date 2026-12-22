@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="daily" android:enabled="true" android:icon="@drawable/sc_daily"
+        android:shortcutShortLabel="@string/daily" android:shortcutLongLabel="@string/daily_long">
+        <intent android:action="android.intent.action.VIEW" android:data="snowmelt://daily"
+            android:targetPackage="io.github.mtyoung99.snowmelt"
+            android:targetClass="io.github.mtyoung99.snowmelt.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="classic" android:enabled="true" android:icon="@drawable/sc_classic"
+        android:shortcutShortLabel="@string/classic" android:shortcutLongLabel="@string/classic">
+        <intent android:action="android.intent.action.VIEW" android:data="snowmelt://classic"
+            android:targetPackage="io.github.mtyoung99.snowmelt"
+            android:targetClass="io.github.mtyoung99.snowmelt.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="journey" android:enabled="true" android:icon="@drawable/sc_journey"
+        android:shortcutShortLabel="@string/journey" android:shortcutLongLabel="@string/journey">
+        <intent android:action="android.intent.action.VIEW" android:data="snowmelt://journey"
+            android:targetPackage="io.github.mtyoung99.snowmelt"
+            android:targetClass="io.github.mtyoung99.snowmelt.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="calm" android:enabled="true" android:icon="@drawable/sc_calm"
+        android:shortcutShortLabel="@string/calm" android:shortcutLongLabel="@string/calm">
+        <intent android:action="android.intent.action.VIEW" android:data="snowmelt://calm"
+            android:targetPackage="io.github.mtyoung99.snowmelt"
+            android:targetClass="io.github.mtyoung99.snowmelt.MainActivity" />
+    </shortcut>
+</shortcuts>
