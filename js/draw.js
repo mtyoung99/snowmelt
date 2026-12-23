@@ -157,7 +157,8 @@ const DRAW=(()=>{
     let vw=0,vh=0,d=1,k=3,ox=0,oy=0,style='snow',fx=[],shake=0,frost=null,fkey='',bg=null,melts=[],open=0,labels=[],trail=new Map(),last=0;
     const X=x=>ox+x*k,Y=y=>oy+y*k;
     function resize(w,h){vw=w;vh=h;d=Math.min(2.5,window.devicePixelRatio||1);cv.style.width=w+'px';cv.style.height=h+'px';const a=Math.round(w*d),b=Math.round(h*d);if(cv.width!==a||cv.height!==b){cv.width=a;cv.height=b}
-      const n=Math.max(1,Math.min(w*d/W,h*d/H));if(n!==k||!frost){k=n;fkey=''}ox=Math.round((w*d-W*k)/2);oy=Math.min(Math.round((h*d-H*k)/2),Math.round(4*d))}
+      // always leave room under the field for a thumb, so it never covers the paddle
+      const thumb=Math.max(76,Math.min(110,h*.15)),n=Math.max(1,Math.min(w*d/W,(h-thumb)*d/H));if(n!==k||!frost){k=n;fkey=''}ox=Math.round((w*d-W*k)/2);oy=Math.round(3*d)}
     const cellAt=(G,r,c)=>[(c+.5)*G.bw,G.top+(r+.5)*G.bh];
     function wipe(x,y,r,a=1){const c=frost.getContext('2d'),f=frost.width/W;c.globalCompositeOperation='destination-out';const g=c.createRadialGradient(x*f,y*f,0,x*f,y*f,r*f);g.addColorStop(0,`rgba(0,0,0,${a})`);g.addColorStop(.55,`rgba(0,0,0,${a*.8})`);g.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=g;c.fillRect((x-r)*f,(y-r)*f,r*2*f,r*2*f);c.globalCompositeOperation='source-over'}
     // each brick keeps two patches of the scene covered: the one behind it, and one lower down

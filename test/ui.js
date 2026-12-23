@@ -39,7 +39,8 @@ const bot=fs.readFileSync(path.join(__dirname,'bot.js'),'utf8');
   ok(await pg.evaluate(()=>document.querySelectorAll('.walls button:not(:disabled)').length)===3,'three walls open at first');
   await tap('.walls button[data-i="0"]');await shot('setup');await fits('setup');await tap('#suStart');await wait(400);await fits('game');
   // ---- touches ----
-  const k=await pg.evaluate(()=>__melt.DR.geom().k);console.log(tag,'brick size',(k*10).toFixed(1)+' x '+(k*5).toFixed(1)+'px');ok(k*10>=26,'bricks big enough');
+  const k=await pg.evaluate(()=>__melt.DR.geom().k);console.log(tag,'brick size',(k*10).toFixed(1)+' x '+(k*5).toFixed(1)+'px');ok(k*10>=25,'bricks big enough');
+  const under=await pg.evaluate(()=>{const g=__melt.DR.geom(),r=document.getElementById('board').getBoundingClientRect();return innerHeight-(r.top+g.y+g.k*(SM.PY+SM.PH))});console.log('  room under the paddle',under.toFixed()+'px');ok(under>=100,'room for a thumb under the paddle '+under);
   let a=await st();ok(a.on,'spark waits on the paddle');await finger([[-20,0,30],[-40,0,30]],W/2,H*.8,false);await wait(150);let c=await st();ok(Math.abs(c.x-(a.x-40/k*1.4))<1.5&&c.on,'paddle follows the finger, a bit further: '+a.x.toFixed(1)+' to '+c.x.toFixed(1));
   await lift();c=await st();ok(!c.on,'lifting lets the spark go');
   await finger([[-300,0,30],[-280,0,60]],W-10,H*.8,false);await wait(200);c=await st();ok(c.x>12&&c.x<30,'turns back at once at the wall: '+c.x.toFixed(1));await lift();

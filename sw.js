@@ -2,7 +2,7 @@
 // on the first open; the time stamp skips GitHub's 10-minute server copy) and fall back to the saved copy offline.
 // Other files are served from the saved copy and refreshed in the background.
 // Bump CACHE with every update.
-const CACHE = 'snowmelt-v1';
+const CACHE = 'snowmelt-v2';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png',
   'icons/journey.png', 'icons/daily.png', 'icons/classic.png', 'icons/avalanche.png', 'icons/volley.png', 'icons/calm.png',
   'js/backdrop.js', 'js/engine.js', 'js/levels.js', 'js/settings.js', 'js/sound.js', 'js/draw.js', 'js/coach.js', 'js/app.js',
