@@ -1,5 +1,9 @@
 # Snowmelt
 
+**Play:** https://mtyoung99.github.io/snowmelt/ (to install, use "Add to Home Screen", or in Samsung Internet "Add page to > Apps screen")
+
+**Android app:** https://github.com/mtyoung99/snowmelt/releases/latest (download Snowmelt.apk on the phone and open it)
+
 A brick breaker for the phone. A warm spark bounces off a driftwood paddle and breaks a wall of ice, and every brick you break lets a patch of spring show through behind it.
 
 ## Modes
